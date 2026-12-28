@@ -2,14 +2,14 @@
 
 # Duskberth — 暮汐舷光
 
-A dark [Omarchy](https://omarchy.org/) 4.6 theme built from a dusk coastal landing scene. It ships native `colors.toml` support, a standalone [Ghostty](https://ghostty.org/) theme, a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) pixel-art sprite, and a 60 fps ease-out zoom intro.
+A dark [Omarchy](https://omarchy.org/) 4.6 theme built from a dusk coastal landing scene. It ships native `colors.toml` support, a walk-in intro and animated coastal loop, a standalone [Ghostty](https://ghostty.org/) theme, and a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) pixel-art sprite.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-E59557?style=flat-square&labelColor=10161F)](https://omarchy.org/)
 [![Dark Mode](https://img.shields.io/badge/Mode-Dark-58B0BA?style=flat-square&labelColor=10161F)](#color-palette)
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-7EB886?style=flat-square&labelColor=10161F)](#color-palette)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-6E95D1?style=flat-square&labelColor=10161F)](#ghostty-theme)
 [![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Extra-E3B664?style=flat-square&labelColor=10161F)](#fastfetch-layout)
-[![FFmpeg Zoom Intro](https://img.shields.io/badge/Intro-60%20fps%20Zoom-E06658?style=flat-square&labelColor=10161F)](#zoom-intro)
+[![Walk-In Intro & Loop](https://img.shields.io/badge/Wallpaper-Walk--In%20%26%20Loop-E06658?style=flat-square&labelColor=10161F)](#animated-intro-and-loop)
 [![MIT License](https://img.shields.io/badge/License-MIT-8694A8?style=flat-square&labelColor=10161F)](LICENSE)
 
 </div>
@@ -30,15 +30,40 @@ The pilot walks up from the dunes with a scarred field case in one hand. Her whi
 |---|---|
 | ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
 
-### Zoom intro
+### Animated intro and loop
 
-This theme includes a 2688x1512 wallpaper (`backgrounds/01-duskberth.jpeg`) paired with a 60 fps ease-out zoom intro (`backgrounds/intros/01-duskberth.mp4`, 2560x1440, 5 seconds, no audio). FFmpeg renders the intro from a 3x Lanczos canvas centered on the INOS cockpit, ramp, and pilot (`0.58, 0.56`). The camera settles from 1.12x to 1.00x so the final frame hands off to the still wallpaper cleanly.
+This theme pairs `backgrounds/01-duskberth.jpeg` (2688x1512) with two matching motion clips:
 
-![Duskberth zoom intro preview](screenshots/zoom-preview.webp)
+- `backgrounds/intros/01-duskberth.mp4` (2560x1440, `24 fps`, `8.2 seconds`, no audio): the dusk beach starts empty, then the pilot walks in from the lower-right foreground and stops by the warm ramp glow.
+- `backgrounds/loops/01-duskberth.mp4` (2560x1440, `24 fps`, `8.0 seconds`, no audio): coastal surf rolls across the right shore and recedes, dune grass sways on the left, and red navigation beacons pulse softly while the INOS hull and pilot stay still.
+
+You can [toggle the animated wallpaper off or on](#toggle-the-animated-wallpaper-on-or-off) with one command.
+
+| Walk-in intro preview | Animated coastal loop preview |
+|---|---|
+| ![Duskberth walk-in intro preview](screenshots/intro-preview.webp) | ![Duskberth animated coastal loop preview](screenshots/loop-preview.webp) |
 
 ### Palette card
 
 ![Duskberth palette card](screenshots/palette.png)
+
+## Toggle the animated wallpaper on or off
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
 
 ## Color palette
 
@@ -90,7 +115,7 @@ Body text reaches 13.38:1 on the canvas, which passes WCAG 2.1 AAA without harsh
 
 ## What this theme includes
 
-A Marketplace install copies only the core theme files: `colors.toml`, `backgrounds/`, `backgrounds/intros/`, `preview.png`, `README.md`, and `LICENSE`. Duskberth is complete from those core files because Omarchy generates every app config from `colors.toml` and ships zero executable root configs.
+A Marketplace install copies only the core theme files: `colors.toml`, `backgrounds/`, `backgrounds/intros/`, `backgrounds/loops/`, `preview.png`, `README.md`, and `LICENSE`. Duskberth is complete from those core files because Omarchy generates every app config from `colors.toml` and ships zero executable root configs.
 
 A direct Git install or clone also includes the color-only configs (`shell.toml`, `btop.theme`, `chromium.theme`) and the data-only `extras/` folder. All helper scripts and theme-set hooks live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras). Those scripts download any extra files missing after a Marketplace install.
 
@@ -101,11 +126,12 @@ A direct Git install or clone also includes the color-only configs (`shell.toml`
 | `btop.theme` | Matching dusk slate, surf teal, and tungsten amber gradients for btop |
 | `chromium.theme` | Browser frame color (`12,17,24`) matching `dark_background` |
 | `backgrounds/01-duskberth.jpeg` | Dusk coastal landing wallpaper, 2688x1512 |
-| `backgrounds/intros/01-duskberth.mp4` | 60 fps ease-out zoom intro, 2560x1440, 5 seconds, no audio |
+| `backgrounds/intros/01-duskberth.mp4` | Animated pilot walk-in intro, 2560x1440, 24 fps, 8.2 seconds, no audio |
+| `backgrounds/loops/01-duskberth.mp4` | Animated coastal surf and dune-grass loop, 2560x1440, 24 fps, 8.0 seconds, no audio |
 | `preview.png` | Desktop hero preview for Omarchy Marketplace |
 | `extras/ghostty/duskberth` | Standalone Ghostty 16-color theme with 1:1 parity to `colors.toml` |
 | `extras/fastfetch/` | Full and compact 36x32 pixel-art Fastfetch layouts (data files only) |
-| `screenshots/` | Desktop hero, coding, tiled workflow, zoom WebP preview, and palette card |
+| `screenshots/` | Desktop hero, coding, tiled workflow, intro and loop WebP previews, and palette card |
 
 ## Install
 
@@ -166,9 +192,9 @@ For smaller terminals (61 columns by 18 rows), add `--compact`:
 
 The script saves your existing layout as `default.jsonc` and restores it when you switch to another theme.
 
-#### Zoom intro
+#### Animated intro and loop
 
-Omarchy plays `backgrounds/intros/01-duskberth.mp4` on login and theme switches. You do not need an install step. To render the intro at another size, such as 4K, run:
+Omarchy plays `backgrounds/intros/01-duskberth.mp4` on login and theme switches, then hands off to `backgrounds/loops/01-duskberth.mp4`. You do not need an install step. To render a 60 fps camera zoom intro instead, run:
 
 ```bash
 ./render-intro.sh duskberth --res 3840x2160
@@ -186,5 +212,7 @@ To disable all Omarchy intros, run `omarchy theme bg intro disable`.
 ## Credits and license
 
 Artwork: `Duskberth / 暮汐舷光` (`backgrounds/01-duskberth.jpeg`).
+
+Google Veo 3.1 generated the 1080p walk-in and coastal surf clips from the artwork, composited onto native 2560x1440 Lanczos plates with local navigation beacon pulses.
 
 Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org), [Ghostty](https://ghostty.org), and [Fastfetch](https://github.com/fastfetch-cli/fastfetch). Licensed under the [MIT License](LICENSE).
