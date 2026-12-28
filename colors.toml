@@ -1,6 +1,6 @@
 # Duskberth (暮汐舷光) - Omarchy 4.6 Dark Theme
 # Dusk slate canvas (#10161F), cream hull ink,
-# tungsten ramp amber, and coastal surf teal.
+# tungsten ramp amber, and coastal surf blue.
 
 mode = "dark"
 
@@ -9,7 +9,7 @@ selection = "#2b3d54"
 selection_foreground = "#f1eee6"
 muted = "#8694a8"
 
-hyprland_active_border = "rgba(e59557ee) rgba(58b0baee) 45deg"
+hyprland_active_border = "rgba(e59557ee) rgba(7eb9caee) 45deg"
 hyprland_inactive_border = "rgba(344459cc)"
 
 background = "#10161f"
@@ -25,18 +25,18 @@ bright_foreground = "#f1eee6"
 red = "#e06658"
 yellow = "#e3b664"
 orange = "#e59557"
-green = "#7eb886"
-cyan = "#58b0ba"
+green = "#a6b186"
+cyan = "#7eb9ca"
 blue = "#6e95d1"
-magenta = "#d9a0d6"
+magenta = "#cc799d"
 brown = "#b88664"
 
 bright_red = "#f08678"
 bright_yellow = "#f0cd84"
-bright_green = "#9ad0a1"
-bright_cyan = "#7cc9d2"
+bright_green = "#b9caa6"
+bright_cyan = "#98d2e4"
 bright_blue = "#8eb2e8"
-bright_magenta = "#f0c0ec"
+bright_magenta = "#d3a6bd"
 
 icon_mark = "#e59557"
 splash_accent = "#e59557"

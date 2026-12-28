@@ -5,8 +5,8 @@
 A dark [Omarchy](https://omarchy.org/) 4.6 theme built from a dusk coastal landing scene. It ships native `colors.toml` support, a walk-in intro and animated coastal loop, a standalone [Ghostty](https://ghostty.org/) theme, and a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) pixel-art sprite.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-E59557?style=flat-square&labelColor=10161F)](https://omarchy.org/)
-[![Dark Mode](https://img.shields.io/badge/Mode-Dark-58B0BA?style=flat-square&labelColor=10161F)](#color-palette)
-[![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-7EB886?style=flat-square&labelColor=10161F)](#color-palette)
+[![Dark Mode](https://img.shields.io/badge/Mode-Dark-7EB9CA?style=flat-square&labelColor=10161F)](#color-palette)
+[![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-A6B186?style=flat-square&labelColor=10161F)](#color-palette)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-6E95D1?style=flat-square&labelColor=10161F)](#ghostty-theme)
 [![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Extra-E3B664?style=flat-square&labelColor=10161F)](#fastfetch-layout)
 [![Walk-In Intro & Loop](https://img.shields.io/badge/Wallpaper-Walk--In%20%26%20Loop-E06658?style=flat-square&labelColor=10161F)](#animated-intro-and-loop)
@@ -35,7 +35,7 @@ The pilot walks up from the dunes with a scarred field case in one hand. Her whi
 This theme pairs `backgrounds/01-duskberth.jpeg` (2688x1512) with two matching motion clips:
 
 - `backgrounds/intros/01-duskberth.mp4` (2560x1440, `24 fps`, `8.2 seconds`, no audio): the dusk beach starts empty, then the pilot walks in from the lower-right foreground and stops by the warm ramp glow.
-- `backgrounds/loops/01-duskberth.mp4` (2560x1440, `24 fps`, `8.0 seconds`, no audio): coastal surf rolls across the right shore and recedes, and dune grass sways on the left. Red beacons pulse softly while the INOS hull and pilot stay still.
+- `backgrounds/loops/01-duskberth.mp4` (2560x1440, `24 fps`, `8.0 seconds`, no audio): coastal surf rolls across the right shore and fades into the sand, and dune grass sways on the left. Red beacons pulse softly while the INOS hull and pilot stay still.
 
 You can [toggle the animated wallpaper off or on](#toggle-the-animated-wallpaper-on-or-off) with one command.
 
@@ -69,7 +69,7 @@ The switch works for every Omarchy theme with an animated wallpaper. It stays se
 
 The surfaces, ink, and accents come from sampled regions in `backgrounds/01-duskberth.jpeg`. The canvas (`#10161F`, `OKLCH L=0.199`) anchors in the upper dusk sky so dark windows sit naturally against the slate clouds.
 
-Body text reaches 13.38:1 on the canvas, which passes WCAG 2.1 AAA without harsh glare. Selected text reaches 9.54:1 on its slate-navy selection wash (1.64:1 against the canvas). All six normal ANSI colors pass AA at 5.37:1 or higher, with a 52.4 degree minimum OKLCH hue separation. Every pair among the six ANSI colors stays at least 7.39 apart in simulated deuteranopia. Top-bar accent (7.91:1) and muted icons (6.15:1) pass AA on `dark_background`.
+Body text reaches 13.38:1 on the canvas, which passes WCAG 2.1 AAA without harsh glare. Selected text reaches 9.54:1 on its slate-navy selection wash (1.64:1 against the canvas). All six normal ANSI colors pass AA at 5.37:1 or higher, with a 35.6 degree minimum OKLCH hue separation. Every pair among the six ANSI colors stays at least 7.8 apart (OKLab distance x 100) in simulated deuteranopia, and 6.4 in protanopia. Top-bar accent (7.91:1) and muted icons (6.15:1) pass AA on `dark_background`.
 
 ### Surfaces, ink, and borders
 
@@ -87,7 +87,7 @@ Body text reaches 13.38:1 on the canvas, which passes WCAG 2.1 AAA without harsh
 | `muted` | Comments and dim labels | `#8694A8` | `oklch(0.662 0.0339 257.3)` | 5.89:1 | 6.15:1 | Distant shuttle and cloud midtone |
 | `accent` | Focus, cursor, and icons | `#E59557` | `oklch(0.739 0.1242 57.0)` | 7.58:1 | 7.91:1 | Warm tungsten ramp spill |
 | active border, start | Focused window | `#E59557` | `oklch(0.739 0.1242 57.0)` | 7.58:1 | 7.91:1 | Tungsten ramp glow |
-| active border, end | Focused window | `#58B0BA` | `oklch(0.707 0.0855 205.2)` | 7.21:1 | 7.51:1 | Coastal ocean surf teal |
+| active border, end | Focused window | `#7EB9CA` | `oklch(0.751 0.0655 217.8)` | 8.37:1 | 8.73:1 | Coastal surf blue |
 | inactive border | Other windows | `#344459` | `oklch(0.382 0.0416 255.4)` | 1.83:1 | 1.91:1 | Shadowed slate cloud edge |
 
 ### Semantic and ANSI 16 colors
@@ -96,19 +96,19 @@ Body text reaches 13.38:1 on the canvas, which passes WCAG 2.1 AAA without harsh
 |---|---|---|---|---|---|---|
 | `0` | Black | `#18212E` | `oklch(0.245 0.0282 257.5)` | 1.12:1 | 1.17:1 | Shaded hull steel |
 | `1` | Red | `#E06658` | `oklch(0.656 0.1553 28.6)` | 5.37:1 | 5.60:1 | Terracotta tail fin and beacon light |
-| `2` | Green | `#7EB886` | `oklch(0.729 0.0939 148.1)` | 7.86:1 | 8.19:1 | Tuned from dune olive for readability |
+| `2` | Green | `#A6B186` | `oklch(0.740 0.0606 119.6)` | 8.00:1 | 8.34:1 | Dune grass olive, lifted for contrast |
 | `3` | Yellow | `#E3B664` | `oklch(0.800 0.1131 81.0)` | 9.63:1 | 10.05:1 | Tail fin ochre warning stripe |
 | `4` | Blue | `#6E95D1` | `oklch(0.666 0.0998 258.8)` | 5.95:1 | 6.21:1 | Dusk sky blue, lifted for contrast |
-| `5` | Magenta | `#D9A0D6` | `oklch(0.777 0.0980 328.2)` | 8.60:1 | 8.97:1 | Tuned for readability and colorblind separation |
-| `6` | Cyan | `#58B0BA` | `oklch(0.707 0.0855 205.2)` | 7.21:1 | 7.51:1 | Tuned from ocean surf slate for readability |
+| `5` | Magenta | `#CC799D` | `oklch(0.676 0.1119 353.0)` | 5.87:1 | 6.12:1 | Sunset cloud rose, lifted for contrast |
+| `6` | Cyan | `#7EB9CA` | `oklch(0.751 0.0655 217.8)` | 8.37:1 | 8.73:1 | Coastal surf blue, lifted for contrast |
 | `7` | White | `#C2C7CE` | `oklch(0.828 0.0112 256.7)` | 10.68:1 | 11.14:1 | Weathered aluminum trim |
 | `8` | Bright black | `#8694A8` | `oklch(0.662 0.0339 257.3)` | 5.89:1 | 6.15:1 | Cloud midtone slate |
 | `9` | Bright red | `#F08678` | `oklch(0.732 0.1322 28.6)` | 7.25:1 | 7.56:1 | Glowing wingtip beacon halo |
-| `10` | Bright green | `#9AD0A1` | `oklch(0.808 0.0864 148.1)` | 10.30:1 | 10.74:1 | Tuned green highlight for readability |
+| `10` | Bright green | `#B9CAA6` | `oklch(0.816 0.0525 128.1)` | 10.43:1 | 10.88:1 | Pale dune grass tip |
 | `11` | Bright yellow | `#F0CD84` | `oklch(0.862 0.0997 84.8)` | 11.91:1 | 12.42:1 | Service bulb reflection on cockpit |
 | `12` | Bright blue | `#8EB2E8` | `oklch(0.757 0.0876 258.3)` | 8.37:1 | 8.73:1 | High twilight sky break |
-| `13` | Bright magenta | `#F0C0EC` | `oklch(0.863 0.0793 329.0)` | 11.63:1 | 12.13:1 | Tuned bright magenta for colorblind separation |
-| `14` | Bright cyan | `#7CC9D2` | `oklch(0.789 0.0771 205.2)` | 9.63:1 | 10.05:1 | Tuned surf highlight for readability |
+| `13` | Bright magenta | `#D3A6BD` | `oklch(0.773 0.0608 346.5)` | 8.61:1 | 8.98:1 | Pale rose cloud edge |
+| `14` | Bright cyan | `#98D2E4` | `oklch(0.830 0.0644 219.1)` | 10.96:1 | 11.43:1 | Pale surf highlight |
 | `15` | Bright white | `#F1EEE6` | `oklch(0.949 0.0111 89.7)` | 15.66:1 | 16.33:1 | Pilot flight suit white |
 | `orange` | Orange | `#E59557` | `oklch(0.739 0.1242 57.0)` | 7.58:1 | 7.91:1 | Tungsten ramp glow and sunset strip |
 | `brown` | Brown | `#B88664` | `oklch(0.661 0.0778 55.1)` | 5.73:1 | 5.98:1 | Damp dusk beach sand and rust |
@@ -123,7 +123,7 @@ A direct Git install or clone also includes the color-only configs (`shell.toml`
 |---|---|
 | `colors.toml` | Core dark palette for Omarchy 4.6 (self-sufficient, zero denied root configs) |
 | `shell.toml` | Omarchy Shell bar, launcher, menu, notification, tooltip, polkit, and lock colors |
-| `btop.theme` | Matching dusk slate, surf teal, and tungsten amber gradients for btop |
+| `btop.theme` | Matching dusk slate, surf blue, and tungsten amber gradients for btop |
 | `chromium.theme` | Browser frame color (`12,17,24`) matching `dark_background` |
 | `backgrounds/01-duskberth.jpeg` | Dusk coastal landing wallpaper, 2688x1512 |
 | `backgrounds/intros/01-duskberth.mp4` | Animated pilot walk-in intro, 2560x1440, 24 fps, 8.2 seconds, no audio |

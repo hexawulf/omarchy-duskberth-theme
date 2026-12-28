@@ -1,6 +1,6 @@
 # Duskberth (暮汐舷光) - Omarchy Shell surface tokens
 # Deep dusk slate-navy bar and panels, cream shuttle-hull ink, tungsten-amber focus borders,
-# and coastal surf-teal accents.
+# and coastal surf-blue accents.
 
 [bar]
 background = "#0c1118"
@@ -12,7 +12,7 @@ size-horizontal = 26
 size-vertical = 28
 
 [hyprland]
-active-border = "rgba(e59557ee) rgba(58b0baee) 45deg"
+active-border = "rgba(e59557ee) rgba(7eb9caee) 45deg"
 active-border-foreground = "#e59557"
 
 [controls]
@@ -31,7 +31,7 @@ focus-fill-alpha = 0.16
 focus-border = "#e59557"
 focus-border-width = 1
 focus-border-alpha = 0.88
-selected-color = "#58b0ba"
+selected-color = "#7eb9ca"
 selected-fill-alpha = 0.20
 selected-border = "#e59557"
 selected-border-width = 1
@@ -68,7 +68,7 @@ text = "#e0ddd5"
 border = "#e59557"
 border-alpha = 0.95
 border-width = 2
-countdown = "#58b0ba"
+countdown = "#7eb9ca"
 
 [launcher]
 background = "#10161f"
