@@ -1,0 +1,97 @@
+# Duskberth (暮汐舷光) - btop dark theme
+# Dusk slate-navy terminal canvas, cream shuttle-hull ink, coastal surf-teal telemetry,
+# and warm tungsten-amber to terracotta-red load thresholds.
+
+# Main background
+theme[main_bg]="#10161f"
+
+# Main text color
+theme[main_fg]="#e0ddd5"
+
+# Title color for boxes
+theme[title]="#c2c7ce"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#e59557"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#2b3d54"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#f1eee6"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#8694a8"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#c2c7ce"
+
+# Background color of the percentage meters
+theme[meter_bg]="#0c1118"
+
+# Misc colors for processes box
+theme[proc_misc]="#58b0ba"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#e59557"
+theme[mem_box]="#58b0ba"
+theme[net_box]="#6e95d1"
+theme[proc_box]="#e3b664"
+
+# Box divider line and small boxes line color
+theme[div_line]="#344459"
+
+# Temperature graph color (dune green -> fin ochre -> terracotta red)
+theme[temp_start]="#7eb886"
+theme[temp_mid]="#e3b664"
+theme[temp_end]="#e06658"
+
+# CPU graph colors (surf teal -> dusk sky blue -> twilight mauve)
+theme[cpu_start]="#58b0ba"
+theme[cpu_mid]="#6e95d1"
+theme[cpu_end]="#c28cb4"
+
+# Mem/Disk free meter (dune green -> surf teal -> dusk sky blue)
+theme[free_start]="#7eb886"
+theme[free_mid]="#58b0ba"
+theme[free_end]="#6e95d1"
+
+# Mem/Disk cached meter (dusk sky blue -> twilight mauve -> fin ochre)
+theme[cached_start]="#6e95d1"
+theme[cached_mid]="#c28cb4"
+theme[cached_end]="#e3b664"
+
+# Mem/Disk available meter (bright green -> bright teal -> bright sky blue)
+theme[available_start]="#9ad0a1"
+theme[available_mid]="#7cc9d2"
+theme[available_end]="#8eb2e8"
+
+# Mem/Disk used meter (fin ochre -> tungsten amber -> terracotta red)
+theme[used_start]="#e3b664"
+theme[used_mid]="#e59557"
+theme[used_end]="#e06658"
+
+# Download graph colors (surf teal -> dusk sky blue -> twilight mauve)
+theme[download_start]="#58b0ba"
+theme[download_mid]="#6e95d1"
+theme[download_end]="#c28cb4"
+
+# Upload graph colors (damp sand -> tungsten amber -> fin ochre)
+theme[upload_start]="#b88664"
+theme[upload_mid]="#e59557"
+theme[upload_end]="#e3b664"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#58b0ba"
+theme[process_mid]="#e3b664"
+theme[process_end]="#e06658"
+
+# Graph gradient colors (dusk slate through surf teal and tungsten amber to terracotta red)
+theme[gradient_color_0]="#10161f"
+theme[gradient_color_1]="#18212e"
+theme[gradient_color_2]="#2b3d54"
+theme[gradient_color_3]="#344459"
+theme[gradient_color_4]="#58b0ba"
+theme[gradient_color_5]="#6e95d1"
+theme[gradient_color_6]="#e59557"
+theme[gradient_color_7]="#e06658"

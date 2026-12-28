@@ -1,0 +1,35 @@
+# Duskberth — Standalone Theme for Ghostty
+# Install:
+#   mkdir -p ~/.config/ghostty/themes
+#   cp extras/ghostty/duskberth ~/.config/ghostty/themes/duskberth
+# Activate in ~/.config/ghostty/config:
+#   theme = duskberth
+
+background = #10161F
+foreground = #E0DDD5
+
+cursor-color = #E59557
+cursor-text = #0C1118
+
+selection-background = #2B3D54
+selection-foreground = #F1EEE6
+
+split-divider-color = #344459
+
+palette = 0=#18212E
+palette = 1=#E06658
+palette = 2=#7EB886
+palette = 3=#E3B664
+palette = 4=#6E95D1
+palette = 5=#C28CB4
+palette = 6=#58B0BA
+palette = 7=#C2C7CE
+
+palette = 8=#8694A8
+palette = 9=#F08678
+palette = 10=#9AD0A1
+palette = 11=#F0CD84
+palette = 12=#8EB2E8
+palette = 13=#D8A8CB
+palette = 14=#7CC9D2
+palette = 15=#F1EEE6

@@ -1,0 +1,190 @@
+<div align="center">
+
+# Duskberth — 暮汐舷光
+
+A dark [Omarchy](https://omarchy.org/) 4.6 theme built from a dusk coastal landing scene. It ships native `colors.toml` support, a standalone [Ghostty](https://ghostty.org/) theme, a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) pixel-art sprite, and a 60 fps ease-out zoom intro.
+
+[![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-E59557?style=flat-square&labelColor=10161F)](https://omarchy.org/)
+[![Dark Mode](https://img.shields.io/badge/Mode-Dark-58B0BA?style=flat-square&labelColor=10161F)](#color-palette)
+[![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-7EB886?style=flat-square&labelColor=10161F)](#color-palette)
+[![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-6E95D1?style=flat-square&labelColor=10161F)](#ghostty-theme)
+[![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Extra-E3B664?style=flat-square&labelColor=10161F)](#fastfetch-layout)
+[![FFmpeg Zoom Intro](https://img.shields.io/badge/Intro-60%20fps%20Zoom-E06658?style=flat-square&labelColor=10161F)](#zoom-intro)
+[![MIT License](https://img.shields.io/badge/License-MIT-8694A8?style=flat-square&labelColor=10161F)](LICENSE)
+
+</div>
+
+![Duskberth live desktop with Fastfetch, Neovim, and btop](screenshots/desktop-hero.png)
+
+## Sector Seven
+
+At last light, the coastal shuttle INOS rests on the damp beach past Sector Seven. Salt spray streaks its cream hull, and rust climbs the twin orange tail fins above the clouds. Red wingtip lights blink against the slate sky as the ocean tide draws thin white lines across the shoal.
+
+A second ship waits on the far beach with warm landing lamps lit below its belly. Inside the main hull, yellow service bulbs warm the lowered ramp and spill across the sand. No harbor crane waits on this shore. Ground crews turn the craft around with hand tools before the tide rises.
+
+The pilot walks up from the dunes with a scarred field case in one hand. Her white suit catches the glow from the open ramp. In ten minutes, the turbines will wake, and the sand will clear before night closes in.
+
+## Gallery
+
+| Ghostty, Neovim, ANSI swatches, and btop | Tiled workflow with Omarchy menu and notification |
+|---|---|
+| ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
+
+### Zoom intro
+
+This theme includes a 2688x1512 wallpaper (`backgrounds/01-duskberth.jpeg`) paired with a 60 fps ease-out zoom intro (`backgrounds/intros/01-duskberth.mp4`, 2560x1440, 5 seconds, no audio). FFmpeg renders the intro from a 3x Lanczos canvas centered on the INOS cockpit, ramp, and pilot (`0.58, 0.56`). The camera settles from 1.12x to 1.00x so the final frame hands off to the still wallpaper cleanly.
+
+![Duskberth zoom intro preview](screenshots/zoom-preview.webp)
+
+### Palette card
+
+![Duskberth palette card](screenshots/palette.png)
+
+## Color palette
+
+The surfaces, ink, and accents come from sampled regions in `backgrounds/01-duskberth.jpeg`. The canvas (`#10161F`, `OKLCH L=0.199`) anchors in the upper dusk sky so dark windows sit naturally against the slate clouds.
+
+Body text reaches 13.38:1 on the canvas, which passes WCAG 2.1 AAA without harsh glare. Selected text reaches 9.54:1 on its slate-navy selection wash (1.64:1 against the canvas). All six normal ANSI colors pass AA at 5.37:1 or higher, with a 52.4 degree minimum OKLCH hue separation. Red and green stay clear apart in simulated deuteranopia. Top-bar accent (7.91:1) and muted icons (6.15:1) pass AA on `dark_background`.
+
+### Surfaces, ink, and borders
+
+| Token | Use | Hex | OKLCH | On canvas | On bar | Artwork source |
+|---|---|---|---|---|---|---|
+| `background` | Main canvas | `#10161F` | `oklch(0.199 0.0204 258.3)` | 1.00:1 | 1.04:1 | Deep dusk zenith sky |
+| `lighter_background` | Cards and tooltips | `#18212E` | `oklch(0.245 0.0282 257.5)` | 1.12:1 | 1.17:1 | Shaded hull steel and cloud dark |
+| `dark_background` | Top bar and Chromium frame | `#0C1118` | `oklch(0.176 0.0166 256.8)` | 1.04:1 | 1.00:1 | Night sky above the tail fins |
+| `darker_background` | Tracks and recessed wells | `#080C12` | `oklch(0.153 0.0146 257.6)` | 1.08:1 | 1.03:1 | Deep nacelle intake shadow |
+| `selection` | Selected text and menu rows | `#2B3D54` | `oklch(0.355 0.0466 254.9)` | 1.64:1 | 1.71:1 | Mid dusk slate cloud body |
+| `selection_foreground` | Text on a selection | `#F1EEE6` | `oklch(0.949 0.0111 89.7)` | 15.66:1 | 16.33:1 | Sunlit cream hull highlight |
+| `foreground` | Body text | `#E0DDD5` | `oklch(0.898 0.0113 89.7)` | 13.38:1 | 13.95:1 | Weathered cream shuttle plating |
+| `bright_foreground` | Strong text | `#F1EEE6` | `oklch(0.949 0.0111 89.7)` | 15.66:1 | 16.33:1 | White suit and surf foam |
+| `light_foreground` | Secondary text | `#C2C7CE` | `oklch(0.828 0.0112 256.7)` | 10.68:1 | 11.14:1 | Weathered aluminum hull trim |
+| `muted` | Comments and dim labels | `#8694A8` | `oklch(0.662 0.0339 257.3)` | 5.89:1 | 6.15:1 | Distant shuttle and cloud midtone |
+| `accent` | Focus, cursor, and icons | `#E59557` | `oklch(0.739 0.1242 57.0)` | 7.58:1 | 7.91:1 | Warm tungsten ramp spill |
+| active border, start | Focused window | `#E59557` | `oklch(0.739 0.1242 57.0)` | 7.58:1 | 7.91:1 | Tungsten ramp glow |
+| active border, end | Focused window | `#58B0BA` | `oklch(0.707 0.0855 205.2)` | 7.21:1 | 7.51:1 | Coastal ocean surf teal |
+| inactive border | Other windows | `#344459` | `oklch(0.382 0.0416 255.4)` | 1.83:1 | 1.91:1 | Shadowed slate cloud edge |
+
+### Semantic and ANSI 16 colors
+
+| Slot | Name | Hex | OKLCH | On canvas | On bar | Artwork source |
+|---|---|---|---|---|---|---|
+| `0` | Black | `#18212E` | `oklch(0.245 0.0282 257.5)` | 1.12:1 | 1.17:1 | Shaded hull steel |
+| `1` | Red | `#E06658` | `oklch(0.656 0.1553 28.6)` | 5.37:1 | 5.60:1 | Terracotta tail fin and beacon light |
+| `2` | Green | `#7EB886` | `oklch(0.729 0.0939 148.1)` | 7.86:1 | 8.19:1 | Lifted from coastal dune grass |
+| `3` | Yellow | `#E3B664` | `oklch(0.800 0.1131 81.0)` | 9.63:1 | 10.05:1 | Tail fin ochre warning stripe |
+| `4` | Blue | `#6E95D1` | `oklch(0.666 0.0998 258.8)` | 5.95:1 | 6.21:1 | Dusk sky steel blue |
+| `5` | Magenta | `#C28CB4` | `oklch(0.705 0.0844 336.2)` | 6.66:1 | 6.95:1 | Twilight cloud mauve rim |
+| `6` | Cyan | `#58B0BA` | `oklch(0.707 0.0855 205.2)` | 7.21:1 | 7.51:1 | Coastal ocean surf teal |
+| `7` | White | `#C2C7CE` | `oklch(0.828 0.0112 256.7)` | 10.68:1 | 11.14:1 | Weathered aluminum trim |
+| `8` | Bright black | `#8694A8` | `oklch(0.662 0.0339 257.3)` | 5.89:1 | 6.15:1 | Cloud midtone slate |
+| `9` | Bright red | `#F08678` | `oklch(0.732 0.1322 28.6)` | 7.25:1 | 7.56:1 | Glowing wingtip beacon halo |
+| `10` | Bright green | `#9AD0A1` | `oklch(0.808 0.0864 148.1)` | 10.30:1 | 10.74:1 | Lit sea-grass highlight |
+| `11` | Bright yellow | `#F0CD84` | `oklch(0.862 0.0997 84.8)` | 11.91:1 | 12.42:1 | Service bulb reflection on cockpit |
+| `12` | Bright blue | `#8EB2E8` | `oklch(0.757 0.0876 258.3)` | 8.37:1 | 8.73:1 | High twilight sky break |
+| `13` | Bright magenta | `#D8A8CB` | `oklch(0.786 0.0727 336.2)` | 8.98:1 | 9.36:1 | Pale rose cloud crest |
+| `14` | Bright cyan | `#7CC9D2` | `oklch(0.789 0.0771 205.2)` | 9.63:1 | 10.05:1 | Bright surf foam edge |
+| `15` | Bright white | `#F1EEE6` | `oklch(0.949 0.0111 89.7)` | 15.66:1 | 16.33:1 | Pilot flight suit white |
+| `orange` | Orange | `#E59557` | `oklch(0.739 0.1242 57.0)` | 7.58:1 | 7.91:1 | Tungsten ramp glow and sunset strip |
+| `brown` | Brown | `#B88664` | `oklch(0.661 0.0778 55.1)` | 5.73:1 | 5.98:1 | Damp dusk beach sand and rust |
+
+## What this theme includes
+
+A Marketplace install copies only the core theme files: `colors.toml`, `backgrounds/`, `backgrounds/intros/`, `preview.png`, `README.md`, and `LICENSE`. Duskberth is complete from those core files because Omarchy generates every app config from `colors.toml` and ships zero executable root configs.
+
+A direct Git install or clone also includes the color-only configs (`shell.toml`, `btop.theme`, `chromium.theme`) and the data-only `extras/` folder. All helper scripts and theme-set hooks live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras). Those scripts download any extra files missing after a Marketplace install.
+
+| Path | Content |
+|---|---|
+| `colors.toml` | Core dark palette for Omarchy 4.6 (self-sufficient, zero denied root configs) |
+| `shell.toml` | Omarchy Shell bar, launcher, menu, notification, tooltip, polkit, and lock colors |
+| `btop.theme` | Matching dusk slate, surf teal, and tungsten amber gradients for btop |
+| `chromium.theme` | Browser frame color (`12,17,24`) matching `dark_background` |
+| `backgrounds/01-duskberth.jpeg` | Dusk coastal landing wallpaper, 2688x1512 |
+| `backgrounds/intros/01-duskberth.mp4` | 60 fps ease-out zoom intro, 2560x1440, 5 seconds, no audio |
+| `preview.png` | Desktop hero preview for Omarchy Marketplace |
+| `extras/ghostty/duskberth` | Standalone Ghostty 16-color theme with 1:1 parity to `colors.toml` |
+| `extras/fastfetch/` | Full and compact 36x32 pixel-art Fastfetch layouts (data files only) |
+| `screenshots/` | Desktop hero, coding, tiled workflow, zoom WebP preview, and palette card |
+
+## Install
+
+### Omarchy Linux 4.6
+
+Install with the full Git URL from either the [Omarchy Theme Marketplace](https://themes.omarchy.org/) or a terminal:
+
+```bash
+omarchy theme install https://github.com/hexawulf/omarchy-duskberth-theme
+```
+
+You can also open **Install > Style > Theme** in the Omarchy menu and paste the same URL. Omarchy applies the theme right away. To activate it later, run `omarchy theme set duskberth`.
+
+### Extras
+
+Clone the helper scripts repository first:
+
+```bash
+git clone https://github.com/hexawulf/omarchy-theme-extras.git
+cd omarchy-theme-extras
+```
+
+Each install script supports `--dry-run` to preview actions before it edits any file.
+
+#### Ghostty theme
+
+Install the standalone Ghostty theme and theme-set hook:
+
+```bash
+./ghostty-theme.sh install duskberth --dry-run
+./ghostty-theme.sh install duskberth
+```
+
+To use the Ghostty theme without Omarchy, clone this repository and copy `extras/ghostty/duskberth` to `~/.config/ghostty/themes/duskberth`:
+
+```bash
+git clone https://github.com/hexawulf/omarchy-duskberth-theme
+mkdir -p ~/.config/ghostty/themes
+cp omarchy-duskberth-theme/extras/ghostty/duskberth ~/.config/ghostty/themes/duskberth
+```
+
+Then add `theme = duskberth` to `~/.config/ghostty/config`.
+
+#### Fastfetch layout
+
+The custom Fastfetch layout draws the INOS shuttle, twin orange tail fins, white roundels, tungsten ramp glow, and pilot in 36x32 pixel art. It needs a Nerd Font and a true-color terminal.
+
+```bash
+./fastfetch-theme.sh install duskberth --dry-run
+./fastfetch-theme.sh install duskberth
+```
+
+For smaller terminals (61 columns by 18 rows), add `--compact`:
+
+```bash
+./fastfetch-theme.sh install duskberth --compact
+```
+
+The script saves your existing layout as `default.jsonc` and restores it when you switch to another theme.
+
+#### Zoom intro
+
+Omarchy plays `backgrounds/intros/01-duskberth.mp4` on login and theme switches. You do not need an install step. To render the intro at another size, such as 4K, run:
+
+```bash
+./render-intro.sh duskberth --res 3840x2160
+```
+
+To disable all Omarchy intros, run `omarchy theme bg intro disable`.
+
+#### Remove the extras
+
+```bash
+./ghostty-theme.sh uninstall duskberth
+./fastfetch-theme.sh uninstall duskberth
+```
+
+## Credits and license
+
+Artwork: `Duskberth / 暮汐舷光` (`backgrounds/01-duskberth.jpeg`).
+
+Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org), [Ghostty](https://ghostty.org), and [Fastfetch](https://github.com/fastfetch-cli/fastfetch). Licensed under the [MIT License](LICENSE).

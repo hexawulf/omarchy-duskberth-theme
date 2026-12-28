@@ -1,0 +1,133 @@
+# Duskberth (暮汐舷光) - Omarchy Shell surface tokens
+# Deep dusk slate-navy bar and panels, cream shuttle-hull ink, tungsten-amber focus borders,
+# and coastal surf-teal accents.
+
+[bar]
+background = "#0c1118"
+background-alpha = 0.88
+text = "#e0ddd5"
+active = "#e59557"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "rgba(e59557ee) rgba(58b0baee) 45deg"
+active-border-foreground = "#e59557"
+
+[controls]
+normal-color = "#e0ddd5"
+normal-fill-alpha = 0.05
+normal-border = "#344459"
+normal-border-width = 1
+normal-border-alpha = 0.65
+hover-cursor-color = "#f0cd84"
+hover-cursor-fill-alpha = 0.14
+hover-cursor-border = "#e59557"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.72
+focus-color = "#e59557"
+focus-fill-alpha = 0.16
+focus-border = "#e59557"
+focus-border-width = 1
+focus-border-alpha = 0.88
+selected-color = "#58b0ba"
+selected-fill-alpha = 0.20
+selected-border = "#e59557"
+selected-border-width = 1
+selected-border-alpha = 0.82
+pressed-fill-alpha = 0.28
+selection-fill-alpha = 0.40
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#10161f"
+background-alpha = 0.94
+text = "#e0ddd5"
+border = "#e59557"
+border-alpha = 0.95
+border-width = 1
+
+[tooltip]
+background = "#18212e"
+background-alpha = 0.96
+text = "#e0ddd5"
+border = "#344459"
+border-alpha = 0.95
+
+[notifications]
+background = "#10161f"
+background-alpha = 0.94
+text = "#e0ddd5"
+border = "#e59557"
+border-alpha = 0.95
+border-width = 2
+countdown = "#58b0ba"
+
+[launcher]
+background = "#10161f"
+background-alpha = 0.94
+text = "#e0ddd5"
+border = "#e59557"
+border-alpha = 0.95
+scrim = "#080c12"
+scrim-alpha = 0.55
+selected-background = "#2b3d54"
+selected-background-alpha = 0.95
+selected-text = "#f1eee6"
+selected-border = "#e59557"
+selected-border-alpha = 0.90
+
+[menu]
+background = "#10161f"
+background-alpha = 0.95
+text = "#e0ddd5"
+border = "#e59557"
+border-alpha = 0.90
+scrim = "#080c12"
+scrim-alpha = 0.50
+selected-background = "#2b3d54"
+selected-background-alpha = 0.95
+selected-text = "#f1eee6"
+selected-border = "#e59557"
+selected-border-alpha = 0.88
+
+[polkit]
+background = "#10161f"
+background-alpha = 0.95
+text = "#e0ddd5"
+text-error = "#e06658"
+border = "#e59557"
+border-error = "#e06658"
+border-alpha = 1.0
+scrim = "#080c12"
+scrim-alpha = 0.55
+accent = "#e59557"
+
+[lock]
+background = "#10161f"
+background-alpha = 0.88
+text = "#e0ddd5"
+placeholder = "#8694a8"
+text-error = "#e06658"
+border = "#344459"
+border-active = "#e59557"
+border-error = "#e06658"
+border-alpha = 1.0
+selection = "#2b3d54"
+selection-alpha = 0.55
+
+[image-picker]
+scrim = "#080c12"
+scrim-alpha = 0.48
+text = "#e0ddd5"
+selected-border = "#e59557"
+selected-border-alpha = 1.0
+unselected-border = "#344459"
+unselected-border-alpha = 0.50
