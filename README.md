@@ -35,7 +35,7 @@ The pilot walks up from the dunes with a scarred field case in one hand. Her whi
 This theme pairs `backgrounds/01-duskberth.jpeg` (2688x1512) with two matching motion clips:
 
 - `backgrounds/intros/01-duskberth.mp4` (2560x1440, `24 fps`, `8.2 seconds`, no audio): the dusk beach starts empty, then the pilot walks in from the lower-right foreground and stops by the warm ramp glow.
-- `backgrounds/loops/01-duskberth.mp4` (2560x1440, `24 fps`, `8.0 seconds`, no audio): coastal surf rolls across the right shore and recedes, dune grass sways on the left, and red navigation beacons pulse softly while the INOS hull and pilot stay still.
+- `backgrounds/loops/01-duskberth.mp4` (2560x1440, `24 fps`, `8.0 seconds`, no audio): coastal surf rolls across the right shore and recedes, and dune grass sways on the left. Red beacons pulse softly while the INOS hull and pilot stay still.
 
 You can [toggle the animated wallpaper off or on](#toggle-the-animated-wallpaper-on-or-off) with one command.
 
