@@ -44,7 +44,7 @@ This theme includes a 2688x1512 wallpaper (`backgrounds/01-duskberth.jpeg`) pair
 
 The surfaces, ink, and accents come from sampled regions in `backgrounds/01-duskberth.jpeg`. The canvas (`#10161F`, `OKLCH L=0.199`) anchors in the upper dusk sky so dark windows sit naturally against the slate clouds.
 
-Body text reaches 13.38:1 on the canvas, which passes WCAG 2.1 AAA without harsh glare. Selected text reaches 9.54:1 on its slate-navy selection wash (1.64:1 against the canvas). All six normal ANSI colors pass AA at 5.37:1 or higher, with a 52.4 degree minimum OKLCH hue separation. Red and green stay clear apart in simulated deuteranopia. Top-bar accent (7.91:1) and muted icons (6.15:1) pass AA on `dark_background`.
+Body text reaches 13.38:1 on the canvas, which passes WCAG 2.1 AAA without harsh glare. Selected text reaches 9.54:1 on its slate-navy selection wash (1.64:1 against the canvas). All six normal ANSI colors pass AA at 5.37:1 or higher, with a 52.4 degree minimum OKLCH hue separation. Every pair among the six ANSI colors stays at least 7.39 apart in simulated deuteranopia. Top-bar accent (7.91:1) and muted icons (6.15:1) pass AA on `dark_background`.
 
 ### Surfaces, ink, and borders
 
@@ -71,19 +71,19 @@ Body text reaches 13.38:1 on the canvas, which passes WCAG 2.1 AAA without harsh
 |---|---|---|---|---|---|---|
 | `0` | Black | `#18212E` | `oklch(0.245 0.0282 257.5)` | 1.12:1 | 1.17:1 | Shaded hull steel |
 | `1` | Red | `#E06658` | `oklch(0.656 0.1553 28.6)` | 5.37:1 | 5.60:1 | Terracotta tail fin and beacon light |
-| `2` | Green | `#7EB886` | `oklch(0.729 0.0939 148.1)` | 7.86:1 | 8.19:1 | Lifted from coastal dune grass |
+| `2` | Green | `#7EB886` | `oklch(0.729 0.0939 148.1)` | 7.86:1 | 8.19:1 | Tuned from dune olive for readability |
 | `3` | Yellow | `#E3B664` | `oklch(0.800 0.1131 81.0)` | 9.63:1 | 10.05:1 | Tail fin ochre warning stripe |
-| `4` | Blue | `#6E95D1` | `oklch(0.666 0.0998 258.8)` | 5.95:1 | 6.21:1 | Dusk sky steel blue |
-| `5` | Magenta | `#C28CB4` | `oklch(0.705 0.0844 336.2)` | 6.66:1 | 6.95:1 | Twilight cloud mauve rim |
-| `6` | Cyan | `#58B0BA` | `oklch(0.707 0.0855 205.2)` | 7.21:1 | 7.51:1 | Coastal ocean surf teal |
+| `4` | Blue | `#6E95D1` | `oklch(0.666 0.0998 258.8)` | 5.95:1 | 6.21:1 | Dusk sky blue, lifted for contrast |
+| `5` | Magenta | `#D9A0D6` | `oklch(0.777 0.0980 328.2)` | 8.60:1 | 8.97:1 | Tuned for readability and colorblind separation |
+| `6` | Cyan | `#58B0BA` | `oklch(0.707 0.0855 205.2)` | 7.21:1 | 7.51:1 | Tuned from ocean surf slate for readability |
 | `7` | White | `#C2C7CE` | `oklch(0.828 0.0112 256.7)` | 10.68:1 | 11.14:1 | Weathered aluminum trim |
 | `8` | Bright black | `#8694A8` | `oklch(0.662 0.0339 257.3)` | 5.89:1 | 6.15:1 | Cloud midtone slate |
 | `9` | Bright red | `#F08678` | `oklch(0.732 0.1322 28.6)` | 7.25:1 | 7.56:1 | Glowing wingtip beacon halo |
-| `10` | Bright green | `#9AD0A1` | `oklch(0.808 0.0864 148.1)` | 10.30:1 | 10.74:1 | Lit sea-grass highlight |
+| `10` | Bright green | `#9AD0A1` | `oklch(0.808 0.0864 148.1)` | 10.30:1 | 10.74:1 | Tuned green highlight for readability |
 | `11` | Bright yellow | `#F0CD84` | `oklch(0.862 0.0997 84.8)` | 11.91:1 | 12.42:1 | Service bulb reflection on cockpit |
 | `12` | Bright blue | `#8EB2E8` | `oklch(0.757 0.0876 258.3)` | 8.37:1 | 8.73:1 | High twilight sky break |
-| `13` | Bright magenta | `#D8A8CB` | `oklch(0.786 0.0727 336.2)` | 8.98:1 | 9.36:1 | Pale rose cloud crest |
-| `14` | Bright cyan | `#7CC9D2` | `oklch(0.789 0.0771 205.2)` | 9.63:1 | 10.05:1 | Bright surf foam edge |
+| `13` | Bright magenta | `#F0C0EC` | `oklch(0.863 0.0793 329.0)` | 11.63:1 | 12.13:1 | Tuned bright magenta for colorblind separation |
+| `14` | Bright cyan | `#7CC9D2` | `oklch(0.789 0.0771 205.2)` | 9.63:1 | 10.05:1 | Tuned surf highlight for readability |
 | `15` | Bright white | `#F1EEE6` | `oklch(0.949 0.0111 89.7)` | 15.66:1 | 16.33:1 | Pilot flight suit white |
 | `orange` | Orange | `#E59557` | `oklch(0.739 0.1242 57.0)` | 7.58:1 | 7.91:1 | Tungsten ramp glow and sunset strip |
 | `brown` | Brown | `#B88664` | `oklch(0.661 0.0778 55.1)` | 5.73:1 | 5.98:1 | Damp dusk beach sand and rust |

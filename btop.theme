@@ -49,7 +49,7 @@ theme[temp_end]="#e06658"
 # CPU graph colors (surf teal -> dusk sky blue -> twilight mauve)
 theme[cpu_start]="#58b0ba"
 theme[cpu_mid]="#6e95d1"
-theme[cpu_end]="#c28cb4"
+theme[cpu_end]="#d9a0d6"
 
 # Mem/Disk free meter (dune green -> surf teal -> dusk sky blue)
 theme[free_start]="#7eb886"
@@ -58,7 +58,7 @@ theme[free_end]="#6e95d1"
 
 # Mem/Disk cached meter (dusk sky blue -> twilight mauve -> fin ochre)
 theme[cached_start]="#6e95d1"
-theme[cached_mid]="#c28cb4"
+theme[cached_mid]="#d9a0d6"
 theme[cached_end]="#e3b664"
 
 # Mem/Disk available meter (bright green -> bright teal -> bright sky blue)
@@ -74,7 +74,7 @@ theme[used_end]="#e06658"
 # Download graph colors (surf teal -> dusk sky blue -> twilight mauve)
 theme[download_start]="#58b0ba"
 theme[download_mid]="#6e95d1"
-theme[download_end]="#c28cb4"
+theme[download_end]="#d9a0d6"
 
 # Upload graph colors (damp sand -> tungsten amber -> fin ochre)
 theme[upload_start]="#b88664"
