@@ -4,6 +4,8 @@
 
 A dark [Omarchy](https://omarchy.org/) 4.6 theme built from a dusk coastal landing scene. It ships native `colors.toml` support, a walk-in intro and animated coastal loop, a standalone [Ghostty](https://ghostty.org/) theme, and a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) pixel-art sprite.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/duskberth)
+
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-E59557?style=flat-square&labelColor=10161F)](https://omarchy.org/)
 [![Dark Mode](https://img.shields.io/badge/Mode-Dark-7EB9CA?style=flat-square&labelColor=10161F)](#color-palette)
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-A6B186?style=flat-square&labelColor=10161F)](#color-palette)
